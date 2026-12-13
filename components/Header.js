@@ -6,7 +6,7 @@ export default function Header() {
       <div className=" flex  items-center justify-between px-4 py-3">
         
         <Link
-          href="/"
+          href="/#results" 
           className="flex items-center gap-2 text-lg font-bold text-gray-900"
         >
           <span

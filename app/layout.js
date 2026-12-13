@@ -14,9 +14,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Hemma i Sverige – Trusted local businesses in Stockholm",
-  description:
-    "Find registered local bakers, caterers, beauty parlours, salons and tailors in Stockholm that speak your language.",
+  title: {
+    default: "Hemma i Sverige – Trusted local businesses in Stockholm",
+    template: "%s – Hemma i Sverige",
+  },
+  description: "Find registered local bakers, caterers, beauty parlours, salons and tailors in Stockholm that speak your language.",
 };
 
 export default function RootLayout({ children }) {
