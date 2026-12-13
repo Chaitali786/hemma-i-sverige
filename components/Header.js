@@ -2,35 +2,25 @@ import Link from "next/link";
 
 export default function Header() {
   return (
-    <header className="border-b border-line bg-white">
-      <div className=" flex  items-center justify-between px-4 py-3">
-        
-        <Link
-          href="/#results" 
-          className="flex items-center gap-2 text-lg font-bold text-gray-900"
-        >
-          <span
-            aria-hidden="true"
-            className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand text-white"
-          >
-            H
+    <header className="bg-brand-light/40">
+      <div className="flex flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:py-12">
+       
+        <Link href="/" className="group">
+          <span className="block text-4xl font-bold tracking-tight text-brand-dark sm:text-5xl">
+            Hemma i Sverige
           </span>
-          Hemma i Sverige
+          <span className="mt-2 block text-base text-muted sm:text-lg">
+            Trusted local businesses that speak your language
+          </span>
         </Link>
 
         
-        <nav aria-label="Main" className="flex items-center gap-4">
-          <Link
-            href="/results"
-            className="hidden text-gray-700 hover:text-brand sm:inline"
-          >
-            Browse
-          </Link>
+        <nav aria-label="Main">
           <Link
             href="/suggest"
-            className="rounded-lg px-4 py-2 text-sm font-semibold text-white bg-brand … hover:bg-brand-dark  focus-visible:outline-offset-2 focus-visible:outline-teal-700"
+            className="inline-block rounded-lg bg-brand-dark px-5 py-3 font-semibold text-white hover:bg-brand"
           >
-            Suggest a business
+            Register your business
           </Link>
         </nav>
       </div>

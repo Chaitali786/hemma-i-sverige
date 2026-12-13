@@ -10,7 +10,7 @@ export default function Footer() {
             How we verify
           </Link>
           <Link href="/suggest" className="hover:underline  focus-visible:outline-white">
-            Suggest a business
+            Register Your Business
           </Link>
         </nav>
       </div>
