@@ -9,7 +9,7 @@ export default function BusinessCard({ business }) {
     >
      
       {business.image && (
-        <div className="relative h-44 w-full">
+        <div className="relative aspect-3/2 w-full">
           <Image
             src={business.image}
             alt={business.name}

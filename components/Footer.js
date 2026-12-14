@@ -7,7 +7,7 @@ export default function Footer() {
         <p>Hemma i Sverige · Registered local businesses in Stockholm</p>
         <nav aria-label="Footer" className="flex gap-4">
           <Link href="/about" className="hover:underline  focus-visible:outline-white">
-            How we verify
+            About
           </Link>
           <Link href="/suggest" className="hover:underline  focus-visible:outline-white">
             Register Your Business
