@@ -18,11 +18,8 @@ export default async function Home({ searchParams }) {
        
         <h1 className="sr-only">Find registered local businesses in Stockholm</h1>
 
-        <FilterBar filters={filters} options={options} />
+        <FilterBar filters={filters} options={options} />      
 
-        
-
-        
         {results.length > 0 ? (
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {results.map((business) => (
