@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { fetchBusinessBySlug } from "@/lib/businesses";
 
-
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const { business } = await fetchBusinessBySlug(slug);
@@ -11,17 +10,14 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function BusinessPage({ params }) {
-  
   const { slug } = await params;
 
-  
   const { business, error } = await fetchBusinessBySlug(slug);
 
   if (error) {
     return <p className="p-8">Could not load this business. Please try again later.</p>;
   }
 
-  
   if (!business) {
     notFound();
   }
@@ -32,7 +28,6 @@ export default async function BusinessPage({ params }) {
         ← Back to all businesses
       </Link>
 
-      
       <div className="mt-6 flex flex-col gap-6 sm:flex-row">
         {business.image && (
           <div className="relative aspect-square w-full shrink-0 overflow-hidden rounded-xl sm:w-56">
@@ -54,19 +49,17 @@ export default async function BusinessPage({ params }) {
           <h1 className="text-3xl font-bold text-ink">{business.name}</h1>
           {business.owner && <p className="text-muted">Run by {business.owner}</p>}
 
-         
           <div className="flex flex-wrap gap-2">
             <span className="rounded-full bg-brand-light px-3 py-1 text-xs font-semibold text-brand-dark">
               Registered business
             </span>
             {business.food_registered && (
               <span className="rounded-full bg-brand-light px-3 py-1 text-xs font-semibold text-brand-dark">
-              Food registration
+                Food registration
               </span>
             )}
           </div>
 
-          
           <div className="mt-2 flex flex-wrap gap-3">
             {business.whatsapp && (
               <a
@@ -90,7 +83,6 @@ export default async function BusinessPage({ params }) {
         </div>
       </div>
 
-     
       <section className="mt-8 border-t border-line pt-6">
         <h2 className="text-lg font-semibold text-ink">About</h2>
         <p className="mt-2 text-ink">{business.description}</p>
@@ -107,6 +99,18 @@ export default async function BusinessPage({ params }) {
           <p className="mt-2 text-ink">{business.cultures.join(", ")}</p>
         </section>
       )}
+
+     
+      <section className="mt-6 border-t border-line pt-6">
+        <h2 className="text-lg font-semibold text-ink">Area</h2>
+        <p className="mt-2 text-ink">{business.area}, Stockholm</p>
+        <iframe
+          title={`Map of ${business.area}, Stockholm`}
+          src={`https://www.google.com/maps?q=${encodeURIComponent(business.area + ", Stockholm")}&output=embed`}
+          className="mt-3 h-64 w-full rounded-xl border border-line"
+          loading="lazy"
+        />
+      </section>
 
       {business.registration_note && (
         <p className="mt-8 border-t border-line pt-6 text-sm text-muted">
