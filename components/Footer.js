@@ -6,9 +6,9 @@ export default function Footer() {
       <div className="flex flex-col gap-2 px-4 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
         <p>Hemma i Sverige · Registered local businesses in Stockholm</p>
         <nav aria-label="Footer" className="flex gap-4">
-          <Link href="/about" className="hover:underline  focus-visible:outline-white">
-            About
-          </Link>
+         <Link href="/about" className="hover:underline  focus-visible:outline-white">
+          About
+        </Link>
           <Link href="/suggest" className="hover:underline  focus-visible:outline-white">
             Register Your Business
           </Link>
