@@ -7,7 +7,6 @@ export default function BusinessCard({ business }) {
       href={`/business/${business.slug}`}
       className="flex flex-col overflow-hidden rounded-xl border  bg-white hover:border-brand-accent"
     >
-     
       {business.image && (
         <div className="relative aspect-3/2 w-full">
           <Image
@@ -21,7 +20,6 @@ export default function BusinessCard({ business }) {
       )}
 
       <div className="flex flex-col gap-3 p-4">
-       
         <div className="flex items-start justify-between gap-2">
           <div>
             <h3 className="text-lg font-semibold text-ink">{business.name}</h3>
@@ -30,14 +28,12 @@ export default function BusinessCard({ business }) {
             </p>
           </div>
           <span className="whitespace-nowrap rounded-full bg-brand-light px-2 py-1 text-xs font-semibold text-brand-dark">
-            ✓ Registered
+            Registered
           </span>
         </div>
 
-       
         <p className="text-sm text-ink">{business.description}</p>
 
-        
         <ul className="flex flex-wrap gap-2">
           {business.languages.map((language) => (
             <li
